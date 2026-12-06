@@ -24,5 +24,9 @@ document.getElementById('year').textContent=new Date().getFullYear();
 function data(){return 'Yasir Woodcraft & Interiors — Website Order\nName: '+name.value+'\nPhone: '+phone.value+'\nArea: '+area.value+'\nService: '+service.value+'\nRequest: '+kind.value+'\nDelivery: '+delivery.value+'\nDetails: '+details.value}
 function ok(){return document.getElementById('order').reportValidity()}
 function sendWA(){if(ok())window.open('https://wa.me/923209839180?text='+encodeURIComponent(data()),'_blank','noopener')}
-function sendReview(){const n=document.getElementById('reviewName').value.trim();const r=document.getElementById('reviewRating').value;const t=document.getElementById('reviewText').value.trim();if(!t){document.getElementById('reviewText').focus();return}const msg='Customer Review — Yasir Woodcraft & Interiors\nName: '+(n||'Not provided')+'\nRating: '+r+'/5\nReview: '+t;window.open('https://wa.me/923209839180?text='+encodeURIComponent(msg),'_blank','noopener')}\nfunction sendMail(){if(ok())location.href='mailto:syawan484@gmail.com?subject='+encodeURIComponent('Website order - '+service.value)+'&body='+encodeURIComponent(data())}
+function sendReview(){const n=document.getElementById('reviewName').value.trim();const r=document.getElementById('reviewRating').value;const t=document.getElementById('reviewText').value.trim();if(!t){document.getElementById('reviewText').focus();return}const msg=`Customer Review — Yasir Woodcraft & Interiors
+Name: ${n||'Not provided'}
+Rating: ${r}/5
+Review: ${t}`;window.open('https://wa.me/923209839180?text='+encodeURIComponent(msg),'_blank','noopener')}
+function sendMail(){if(ok())location.href='mailto:syawan484@gmail.com?subject='+encodeURIComponent('Website order - '+service.value)+'&body='+encodeURIComponent(data())}
 </script></body></html>
