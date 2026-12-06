@@ -1,11 +1,15 @@
-<div align="center">
+# Yasir Woodcraft & Interiors
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Professional woodworking, custom furniture and home interior website for Rawalpindi, Islamabad and Murree.
 
-  <h1>Built with AI Studio</h2>
+## Website
+- Static website entry point: `index.html`
+- WhatsApp order form: opens a prefilled WhatsApp message to +92 320 9839180
+- Email request: opens the visitor's email app addressed to syawan484@gmail.com
+- Includes kitchens, wardrobes, doors, furniture, wallpaper, PVC, painting, polish, repairs, woodcraft and custom interiors.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Free publishing
+A GitHub Actions workflow is included at `.github/workflows/pages.yml` to deploy this repository to GitHub Pages. In repository Settings → Pages, select **GitHub Actions** as the build and deployment source if Pages is not already enabled.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Important limitations
+This is a static website. Website/email order submissions are not stored in a private database yet. Product photo uploads, secure admin access and persistent online image storage require a backend or hosted storage service.
