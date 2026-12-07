@@ -1,15 +1,24 @@
-# Yasir Woodcraft & Interiors
+# Prime Woodworks
 
-Professional woodworking, custom furniture and home interior website for Rawalpindi, Islamabad and Murree.
+Professional woodworking, custom furniture and home interior services in Rawalpindi, Islamabad and Murree.
 
-## Website
-- Static website entry point: `index.html`
-- WhatsApp order form: opens a prefilled WhatsApp message to +92 320 9839180
-- Email request: opens the visitor's email app addressed to syawan484@gmail.com
-- Includes kitchens, wardrobes, doors, furniture, wallpaper, PVC, painting, polish, repairs, woodcraft and custom interiors.
+## Live website
+https://ddhhyassfc-prog.github.io/Kohsar-wood-interior-/
 
-## Free publishing
-A GitHub Actions workflow is included at `.github/workflows/pages.yml` to deploy this repository to GitHub Pages. In repository Settings → Pages, select **GitHub Actions** as the build and deployment source if Pages is not already enabled.
+## Website features
+- Responsive website for kitchen cabinets, wardrobes, wooden doors, custom furniture and home interiors.
+- Dedicated service pages for kitchens, wardrobes, doors, furniture, wallpaper/PVC, ceiling and wall panels, wood polish/painting, and home interiors.
+- Quote and order requests open a prefilled WhatsApp message or the visitor's email application.
+- Furniture reference gallery, service FAQs, and contact details.
+- SEO metadata, structured business/service information, sitemap, and robots.txt.
+
+## Publishing
+The site is published with GitHub Pages from the main branch. The repository uses GitHub's Pages build and deployment workflow.
+
+## Contact
+- WhatsApp: +92 320 9839180
+- Email: syawan484@gmail.com
+- Service areas: Rawalpindi, Islamabad and Murree, Pakistan.
 
 ## Important limitations
-This is a static website. Website/email order submissions are not stored in a private database yet. Product photo uploads, secure admin access and persistent online image storage require a backend or hosted storage service.
+This is a static website. Orders are sent by the visitor through WhatsApp or their email application and are not stored in a website database. Reference photos are previewed in the browser and must be attached manually in WhatsApp. An admin dashboard and persistent online photo uploads would require a backend service.
