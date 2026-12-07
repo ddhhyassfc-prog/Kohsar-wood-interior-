@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ddhhyassfc-prog.github.io/Kohsar-wood-interior-/sitemap.xml
